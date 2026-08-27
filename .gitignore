@@ -1,0 +1,38 @@
+# Системные файлы
+Thumbs.db
+ehthumbs.db
+desktop.ini
+.DS_Store
+
+# Редакторы
+.vscode/
+.idea/
+*.swp
+*~
+
+# Временные и отладочные
+_debug.html
+_dbg_*.html
+_t*.html
+*.log
+*.bak
+
+# Заявки и сборка Go-сервера
+leads.jsonl
+server/server
+server/server.exe
+server/build/
+
+# База данных и загруженные фотографии — это данные, а не код
+data/
+uploads/
+*.db
+*.db-shm
+*.db-wal
+
+# Кеш дизайн-детектора — машинный, в репозиторий не нужен
+.impeccable/hook.cache.json
+
+# Кеш Python от инструментов перевода
+__pycache__/
+*.pyc
